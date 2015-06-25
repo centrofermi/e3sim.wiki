@@ -1,0 +1,6 @@
+# Shower generator
+
+     /opt/eee/e3sim/app/e3showers.py -e 1.E5 -n 900 -s 300100 -m 1 -o /MC/100000 > /opt/eee/e3sim.log/1.E5.300100.log &
+
+# Converter
+    /opt/eee/e3sim/app/e3corsika2root.py -s 100000 -e 109999 -i /MC/1000 > /opt/eee/e3sim.log/conv100000.log
