@@ -4,3 +4,6 @@
 
 # Converter
     /opt/eee/e3sim/app/e3corsika2root.py -s 100000 -e 109999 -i /MC/1000 > /opt/eee/e3sim.log/conv100000.log 2>&1 &
+
+# Root Macro
+    /home/eeesoft/root/bin/root -b 'muonDistribution.C("10000000",450007,1)'
